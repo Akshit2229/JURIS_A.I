@@ -1,0 +1,76 @@
+{
+  "name": "ChatSession",
+  "description": "Stores chat sessions between users and the legal AI assistant",
+  "properties": {
+    "session_id": {
+      "type": "string",
+      "description": "Unique identifier for the chat session"
+    },
+    "user_query": {
+      "type": "string",
+      "description": "User's legal query or case statement"
+    },
+    "ai_response": {
+      "type": "string",
+      "description": "AI assistant's response with legal analysis"
+    },
+    "applicable_sections": {
+      "type": "array",
+      "description": "Legal sections identified as applicable",
+      "items": {
+        "type": "object",
+        "properties": {
+          "section": {
+            "type": "string"
+          },
+          "act": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "punishment": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "precedents": {
+      "type": "array",
+      "description": "Relevant case precedents",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case_name": {
+            "type": "string"
+          },
+          "citation": {
+            "type": "string"
+          },
+          "excerpt": {
+            "type": "string"
+          },
+          "relevance_score": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "confidence_score": {
+      "type": "number",
+      "description": "Confidence score of the AI response (0-1)"
+    },
+    "feedback": {
+      "type": "string",
+      "description": "User feedback on the response quality"
+    },
+    "verified_by_lawyer": {
+      "type": "boolean",
+      "description": "Whether the response has been verified by a legal professional"
+    },
+    "case_category": {
+      "type": "string",
+      "description": "Category of the legal case: criminal, civil, constitutional, etc."
+    }
+  }
+}

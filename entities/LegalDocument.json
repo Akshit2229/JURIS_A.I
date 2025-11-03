@@ -1,0 +1,67 @@
+{
+  "name": "LegalDocument",
+  "description": "Stores Indian legal documents including case laws, statutes, and judgments",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the legal document"
+    },
+    "document_type": {
+      "type": "string",
+      "description": "Type of document: case_law, statute, judgment, bare_act"
+    },
+    "content": {
+      "type": "string",
+      "description": "Full text content of the document"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Brief summary of the document"
+    },
+    "sections": {
+      "type": "array",
+      "description": "Legal sections referenced in the document",
+      "items": {
+        "type": "string"
+      }
+    },
+    "court": {
+      "type": "string",
+      "description": "Court that issued the judgment (if applicable)"
+    },
+    "date_issued": {
+      "type": "string",
+      "description": "Date the document was issued"
+    },
+    "citation": {
+      "type": "string",
+      "description": "Legal citation for the document"
+    },
+    "parties": {
+      "type": "array",
+      "description": "Parties involved in the case",
+      "items": {
+        "type": "string"
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "description": "Keywords for search and categorization",
+      "items": {
+        "type": "string"
+      }
+    },
+    "embedding_vector": {
+      "type": "string",
+      "description": "JSON string of the document embedding vector"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL to the original document file"
+    },
+    "status": {
+      "type": "string",
+      "description": "Processing status: pending, processed, error"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "LegalSection",
+  "description": "Stores information about specific legal sections from various acts",
+  "properties": {
+    "section_number": {
+      "type": "string",
+      "description": "Section number (e.g., 380, 457)"
+    },
+    "act_name": {
+      "type": "string",
+      "description": "Name of the act (e.g., IPC, CrPC, IT Act)"
+    },
+    "title": {
+      "type": "string",
+      "description": "Title of the section"
+    },
+    "description": {
+      "type": "string",
+      "description": "Full text of the section"
+    },
+    "punishment": {
+      "type": "string",
+      "description": "Prescribed punishment for the offense"
+    },
+    "keywords": {
+      "type": "array",
+      "description": "Keywords associated with this section",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_sections": {
+      "type": "array",
+      "description": "Related sections that often apply together",
+      "items": {
+        "type": "string"
+      }
+    },
+    "category": {
+      "type": "string",
+      "description": "Category of offense: theft, assault, fraud, etc."
+    },
+    "is_cognizable": {
+      "type": "boolean",
+      "description": "Whether the offense is cognizable"
+    },
+    "is_bailable": {
+      "type": "boolean",
+      "description": "Whether the offense is bailable"
+    }
+  }
+}
