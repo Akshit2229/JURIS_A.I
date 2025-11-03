@@ -193,7 +193,7 @@ Please provide structured output for database storage.
   return (
     <div className="container mx-auto p-6">
       <div className="mb-6">
-        <h1 className="text-3xl font-bold mb-2">Legal Knowledge Base Admin</h1>
+        <h1 className="text-3xl font-bold mb-2">JURIS A.I - Legal Knowledge Base Admin</h1>
         <p className="text-muted-foreground">
           Manage legal documents, sections, and monitor system performance
         </p>
@@ -218,6 +218,8 @@ Please provide structured output for database storage.
             Settings
           </TabsTrigger>
         </TabsList>
+
+        {/* ... keep existing code (all the TabsContent sections and other components remain the same) ... */}
 
         <TabsContent value="documents" className="space-y-6">
           <div className="flex justify-between items-center">

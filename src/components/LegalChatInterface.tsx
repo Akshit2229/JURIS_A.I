@@ -157,7 +157,7 @@ Focus on Indian law and provide specific section numbers where applicable.
         <CardHeader className="pb-3">
           <CardTitle className="flex items-center gap-2">
             <Scale className="h-6 w-6 text-blue-600" />
-            RAG-Based Legal Assistant for Indian Law
+            JURIS A.I - Legal Assistant for Indian Law
           </CardTitle>
           <Alert>
             <AlertTriangle className="h-4 w-4" />
@@ -176,7 +176,7 @@ Focus on Indian law and provide specific section numbers where applicable.
             {messages.length === 0 ? (
               <div className="text-center text-muted-foreground py-8">
                 <BookOpen className="h-12 w-12 mx-auto mb-4 opacity-50" />
-                <h3 className="text-lg font-medium mb-2">Welcome to Legal AI Assistant</h3>
+                <h3 className="text-lg font-medium mb-2">Welcome to JURIS A.I</h3>
                 <p>Describe your legal case or query to get analysis of applicable Indian law sections, precedents, and punishments.</p>
                 <div className="mt-4 text-sm">
                   <p><strong>Example:</strong> "A person broke into a house at night and stole jewelry worth ₹50,000"</p>
